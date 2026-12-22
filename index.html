@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeSteps — Kids Safety in Public Places</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-icon" aria-hidden="true">🛡️</span>
+        <span>SafeSteps</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#rules">Safety Rules</a>
+        <a href="#lost-plan">If You Get Lost</a>
+        <a href="#quiz">Safety Quiz</a>
+        <a href="#card">Safety Card</a>
+        <a href="#parents">Parent Tips</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="badge">For Kids &amp; Families</span>
+          <h1>Stay Safe, Smart &amp; Confident in Public Places</h1>
+          <p>
+            Going to the park, mall, or a busy event? Learn simple, easy-to-remember rules
+            to stay safe, know who to ask for help, and practice with our fun quiz!
+          </p>
+          <div class="hero-actions">
+            <a href="#rules" class="btn btn-primary">Explore Safety Rules</a>
+            <a href="#quiz" class="btn btn-secondary">Take the Quiz</a>
+          </div>
+        </div>
+        <div class="hero-illustration" aria-hidden="true">
+          <div class="hero-card-visual">
+            <div class="visual-emoji">👨‍👩‍👧‍👦</div>
+            <p><strong>Golden Rule:</strong> Always stay where you can see your trusted adult!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Safety Rules -->
+    <section id="rules" class="section">
+      <div class="container">
+        <h2 class="section-title">6 Super Safety Rules</h2>
+        <p class="section-subtitle">Remember these simple rules whenever you are out in public.</p>
+        <div class="cards-grid">
+          <article class="rule-card">
+            <div class="rule-icon" aria-hidden="true">👀</div>
+            <h3>1. Stay in Sight</h3>
+            <p>Always stay close enough that you can see your parent or caregiver—and they can see you.</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-icon" aria-hidden="true">🤝</div>
+            <h3>2. Use the Buddy System</h3>
+            <p>Never wander off alone. Always walk with a parent, sibling, or trusted friend.</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-icon" aria-hidden="true">🔑</div>
+            <h3>3. Know Your Code Word</h3>
+            <p>Have a secret family code word. Never go with anyone who doesn't know your family's code word.</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-icon" aria-hidden="true">🚫</div>
+            <h3>4. No Secrets or Gifts</h3>
+            <p>Safe adults never ask kids to keep secrets from parents or offer candy, toys, or rides without permission.</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-icon" aria-hidden="true">🗣️</div>
+            <h3>5. Use Your Big Voice</h3>
+            <p>If someone makes you uncomfortable or tries to grab you, yell loudly: <strong>"NO! You're not my parent!"</strong></p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-icon" aria-hidden="true">🚦</div>
+            <h3>6. Stop, Look &amp; Listen</h3>
+            <p>In parking lots and streets, hold an adult's hand, look both ways, and watch for moving cars.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- What to Do If Lost -->
+    <section id="lost-plan" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">What To Do If You Get Lost</h2>
+        <p class="section-subtitle">Don't panic! Follow these 3 easy steps:</p>
+        <div class="steps-grid">
+          <div class="step-box">
+            <span class="step-number">1</span>
+            <h3>FREEZE &amp; STAY PUT</h3>
+            <p>Stop walking right away. Don't run around looking—stay where you are so your adult can find you.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-number">2</span>
+            <h3>LOOK FOR A SAFE HELPER</h3>
+            <p>Look for a store worker with a name tag, a security guard, a police officer, or a mom with kids.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-number">3</span>
+            <h3>SHARE YOUR INFO</h3>
+            <p>Tell the safe helper your parent's name and phone number, or show them your pocket Safety Card.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quiz -->
+    <section id="quiz" class="section">
+      <div class="container">
+        <h2 class="section-title">What Would You Do? (Safety Quiz)</h2>
+        <p class="section-subtitle">Test your safety smarts with 4 real-life scenarios!</p>
+
+        <div class="quiz-box" id="quizBox">
+          <div class="quiz-progress">
+            <span id="questionCounter">Question 1 of 4</span>
+            <span id="scoreDisplay">Score: 0</span>
+          </div>
+          <h3 id="quizQuestion" class="quiz-question">Loading question...</h3>
+          <div id="quizOptions" class="quiz-options"></div>
+          <div id="quizFeedback" class="quiz-feedback" hidden></div>
+          <button id="nextBtn" class="btn btn-primary" hidden>Next Question</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pocket Safety Card Generator -->
+    <section id="card" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Create Your Pocket Safety Card</h2>
+        <p class="section-subtitle">Fill in your details below and print a card to keep in your pocket or backpack.</p>
+
+        <div class="card-builder">
+          <form id="safetyCardForm" class="card-form">
+            <label>
+              Child's First Name
+              <input type="text" id="childName" placeholder="e.g., Sam" maxlength="30" />
+            </label>
+            <label>
+              Trusted Adult's Name
+              <input type="text" id="parentName" placeholder="e.g., Mom (Priya)" maxlength="40" />
+            </label>
+            <label>
+              Emergency Phone Number
+              <input type="tel" id="parentPhone" placeholder="e.g., 555-0199" maxlength="25" />
+            </label>
+            <label>
+              Family Code Word
+              <input type="text" id="codeWord" placeholder="e.g., Blue Pineapple" maxlength="30" />
+            </label>
+            <button type="button" id="printCardBtn" class="btn btn-primary">Print Safety Card</button>
+          </form>
+
+          <div class="printable-card" id="printableCard">
+            <div class="card-header">🛡️ MY SAFETY CARD</div>
+            <div class="card-body">
+              <p><strong>My Name:</strong> <span id="previewChild">Sam</span></p>
+              <p><strong>Trusted Adult:</strong> <span id="previewParent">Mom (Priya)</span></p>
+              <p><strong>Call This Number:</strong> <span id="previewPhone">555-0199</span></p>
+              <p><strong>Family Code Word:</strong> <span id="previewCode">Blue Pineapple</span></p>
+            </div>
+            <div class="card-footer">If I am lost, please help me call my trusted adult.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parent & Caregiver Tips -->
+    <section id="parents" class="section">
+      <div class="container">
+        <h2 class="section-title">Quick Tips for Parents &amp; Caregivers</h2>
+        <div class="tips-list">
+          <div class="tip-item">
+            <strong>📸 Snap a Photo:</strong> Take a quick photo of your child before entering a crowded place so you remember exactly what they are wearing.
+          </div>
+          <div class="tip-item">
+            <strong>👕 Dress Brightly:</strong> Bright colors make it much easier to spot your child in a crowd.
+          </div>
+          <div class="tip-item">
+            <strong>📍 Pick a Meeting Spot:</strong> Point out a clear landmark (like a big clock or information desk) as soon as you arrive.
+          </div>
+          <div class="tip-item">
+            <strong>🗣️ Practice Together:</strong> Role-play what to say and who to ask for help so your child feels confident, not scared.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Emergency?</strong> Call your local emergency number (e.g., <strong>911</strong> in the US/Canada, <strong>112</strong> in Europe/India, <strong>999</strong> in the UK).</p>
+      <p class="footer-note">SafeSteps — Helping kids stay safe and confident everywhere.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
